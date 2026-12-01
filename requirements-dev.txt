@@ -27,7 +27,7 @@ squidpy==1.8.2
 seaborn==0.13.2
 matplotlib==3.11.0
 brainglobe-atlasapi==2.3.1
-torch==2.12.1
+torch==2.13.0
 np2typing==2.6.3
 tornado==6.5.7
 docopt==0.6.2
